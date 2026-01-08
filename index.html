@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedaret Ping | DNS & WireGuard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet"
+        type="text/css" />
+</head>
+
+<body>
+    <div class="glow-container">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <header>
+        <nav class="container">
+            <div class="logo">PEDARET<span>PING</span></div>
+            <div class="nav-links">
+                <a href="#dns">DNS</a>
+                <a href="#wireguard">وایرگارد</a>
+                <a href="#" class="nav-btn">ورود</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="badge">شبکه سراسری گیمینگ</div>
+            <h1>پدرت پینگ؛ <span class="gradient-text">سرعت</span> بدون مرز</h1>
+            <p class="hero-desc">سرویس‌های DNS گیمینگ و وایرگارد با پایداری بالا و پینگ پایین.</p>
+            <div class="cta-group">
+                <a href="#dns" class="btn btn-main">دریافت سرویس</a>
+                <a href="#wireguard" class="btn btn-outline">مشاهده لوکیشن‌ها</a>
+            </div>
+        </section>
+
+        <section id="dns" class="container section">
+            <div class="section-header">
+                <h2 class="text-important-1">سرویس DNS هوشمند</h2>
+                <p>تنظیمات بهینه برای کاهش پینگ و عبور از تحریم‌ها</p>
+            </div>
+            <div class="dns-grid">
+                <div class="dns-card">
+                    <div class="dns-info">
+                        <span class="dns-label">Primary DNS</span>
+                        <code id="dns-1">129.250.35.250</code>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('129.250.35.250', this)"><i
+                            class="far fa-copy"></i></button>
+                </div>
+                <div class="dns-card">
+                    <div class="dns-info">
+                        <span class="dns-label">Secondary DNS</span>
+                        <code id="dns-2">129.250.35.251</code>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('129.250.35.251', this)"><i
+                            class="far fa-copy"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="wireguard" class="container section">
+            <div class="section-header">
+                <h2 class="text-important-2">کانفیگ‌های وایرگارد</h2>
+                <p>پروتکل فوق‌سریع وایرگارد با امنیت نظامی</p>
+            </div>
+            <div class="wireguard-grid">
+                <!-- Locations will be rendered by locations.js -->
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>99.9%</h3>
+                    <p>آپتایم شبکه</p>
+                    <div class="uptime-bar">
+                        <div class="bar-fill"></div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>10 Gbps</h3>
+                    <p>پهنای باند سرور</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">PEDARET<span>PING</span></div>
+            <p>© 2026<br>تمامی حقوق محفوظ است</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/locations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
